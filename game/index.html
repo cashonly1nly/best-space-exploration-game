@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farlight — A Kestrel Survey</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" width="1280" height="720"></canvas>
+
+  <header id="hud-top">
+    <div class="brand">FARLIGHT <span>· KESTREL SURVEY</span></div>
+    <div class="meters">
+      <label class="meter">FUEL
+        <span class="bar"><i id="fuel-bar"></i></span>
+        <b id="fuel-num">100</b>
+      </label>
+      <label class="meter">HULL
+        <span class="bar"><i id="hull-bar"></i></span>
+        <b id="hull-num">100</b>
+      </label>
+      <label class="meter">SCAN
+        <span class="bar"><i id="scan-bar"></i></span>
+        <b id="scan-num">READY</b>
+      </label>
+    </div>
+    <div class="tally">
+      <div><span id="credits-num">0</span><small>CREDITS</small></div>
+      <div><span id="survey-num">0/8</span><small>SURVEYED</small></div>
+    </div>
+  </header>
+
+  <aside id="log-panel">
+    <h2>SHIP'S LOG</h2>
+    <p id="objective">Chart all eight worlds, then bring Kestrel home to Port Meridian.</p>
+    <ol id="log"></ol>
+  </aside>
+
+  <div id="prompt"></div>
+  <div id="toast"></div>
+
+  <footer id="hint">
+    <span><b>WASD / ←↑↓→</b> thrust</span>
+    <span><b>Click</b> a world to plot a course</span>
+    <span><b>E</b> survey / dock</span>
+    <span><b>Q</b> scan</span>
+    <span><b>P</b> pause</span>
+    <span><b>M</b> sound</span>
+    <span><b>R</b> fly again</span>
+  </footer>
+
+  <div id="overlay"></div>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
